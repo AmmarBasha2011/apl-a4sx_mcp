@@ -1,0 +1,20 @@
+{
+  "name": "a4sx_mcp",
+  "package": "a4sx-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة a4sx_mcp للغة APL",
+  "description": "مكتبة a4sx_mcp للغة APL. كلمات عربية للغة APL تلف حزمة a4sx_mcp.",
+  "entry": "a4sx_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "a4sx-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "a4sx_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-a4sx_mcp"
+}
